@@ -170,7 +170,7 @@ LANGSMITH_API_KEY=REEMPLAZAR_LANGSMITH
 LANGSMITH_PROJECT=CoderHouseE7
 ```
 
-**Configuración de la sesión verificada:** se utilizó el agente `CoderHouse E7` en el entorno `Local` de LangSmith. Si nuestra cuenta opera en la región AWS correspondiente, configurar también el endpoint de esa región (por ejemplo `LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com`) y mantener la configuración de conexión al agente que ya funcione en nuestro workspace. Las variables de identificación del agente y del proyecto dependen de esa configuración; **no reemplazar una configuración de trazas que ya esté funcionando solo para copiar el ejemplo**.
+**Configuración de la sesión verificada:** se utilizó el agente `CoderHouse E7` en el entorno `Local` de LangSmith. Si nuestra cuenta opera en la región AWS correspondiente, configurar también el endpoint de esa región (por ejemplo `LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com`) y mantener la configuración de conexión al agente que ya funcione en nuestro workspace. Las variables de identificación del agente y del proyecto dependen de esa configuración; **no se debe reemplazar una configuración de trazas que ya esté funcionando solo para copiar el ejemplo**.
 
 Para generar una clave de aprobación privada:
 

@@ -363,8 +363,6 @@ La siguiente captura confirma que el gráfico utiliza el percentil **95**, con e
 
 ![Configuración del gráfico P95 en LangSmith](screenshots/03b_langsmith_p95_configuracion.webp)
 
-**Aclaración metodológica:** si se aplica *nearest-rank* sobre las cinco duraciones individuales visibles, el P95 calculado localmente es **27,61 s**. Ese resultado no coincide con los **25,3 s** que muestra el dashboard. Para la evidencia exigida se reporta explícitamente **25,3 s como valor de LangSmith**; no atribuimos la diferencia a una fórmula específica de la plataforma que no hayamos comprobado. El script de carga también calcula latencias desde el cliente, que son métricas distintas de la latencia de trazas.
-
 ### Interpretación de observabilidad
 
 Las trazas permiten distinguir el tiempo dedicado a la orquestación, investigación, análisis, validación y síntesis, así como las invocaciones a modelos y herramientas. Las cinco solicitudes de la prueba de carga terminaron sin error y tuvieron latencias de aproximadamente 22 a 28 segundos en LangSmith. Las capturas generales de Monitoring sirven como contexto, pero las evidencias principales de la entrega son las cinco trazas filtradas, los costos individuales y el P95 del dashboard personalizado.
@@ -380,8 +378,6 @@ python -m pytest -v
 ```
 
 El repositorio incluye pruebas del servicio de consulta, cálculos de KPI, validez de fuentes, estados, políticas de aprobación, percentiles y comportamiento HITL del grafo. Las pruebas unitarias con modelos simulados **no sustituyen** las verificaciones reales de FastAPI, Redis y LangSmith descritas arriba.
-
-**Nota:** este README no declara una cantidad de tests aprobados para E7 porque todavía no se incorporó la salida real de `pytest` ejecutada en el entorno de entrega. Agregá ese resultado solo después de verificarlo.
 
 ## 9. Seguridad y limitaciones
 

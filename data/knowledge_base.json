@@ -1,0 +1,47 @@
+[
+  {
+    "source_id": "api-pagos-2026-10",
+    "title": "Reporte de API de pagos — octubre de 2026",
+    "category": "service_report",
+    "tags": ["api", "pagos", "octubre", "2026", "errores", "5xx", "latencia", "p95", "transacciones"],
+    "content": "Informe de octubre 2026 del servicio API de pagos. Registra 120000 solicitudes, 1800 errores HTTP 5xx y latencia p95 de 710 milisegundos. Datos ficticios de un laboratorio educativo.",
+    "metrics": {"period": "2026-10", "requests": 120000, "errors_5xx": 1800, "p95_latency_ms": 710}
+  },
+  {
+    "source_id": "api-pagos-2026-11",
+    "title": "Reporte de API de pagos — noviembre de 2026",
+    "category": "service_report",
+    "tags": ["api", "pagos", "noviembre", "2026", "errores", "5xx", "latencia", "p95", "transacciones"],
+    "content": "Informe de noviembre 2026 del servicio API de pagos. Registra 145000 solicitudes, 870 errores HTTP 5xx y latencia p95 de 590 milisegundos. Datos ficticios de un laboratorio educativo.",
+    "metrics": {"period": "2026-11", "requests": 145000, "errors_5xx": 870, "p95_latency_ms": 590}
+  },
+  {
+    "source_id": "politica-calidad-api-pagos",
+    "title": "Política de calidad del servicio API de pagos",
+    "category": "policy",
+    "tags": ["api", "pagos", "errores", "5xx", "latencia", "p95", "slo", "umbral"],
+    "content": "La política didáctica exige tasa de errores HTTP 5xx menor o igual al 1 por ciento y latencia p95 menor o igual a 600 milisegundos.",
+    "thresholds": {"max_error_rate_pct": 1.0, "max_p95_latency_ms": 600}
+  },
+  {
+    "source_id": "politica-rotacion-secretos",
+    "title": "Buenas prácticas de rotación de secretos",
+    "category": "security",
+    "tags": ["api", "seguridad", "secreto", "clave", "credenciales"],
+    "content": "Las credenciales de API deben permanecer en un vault, con permisos mínimos y rotación periódica. Este documento no aporta KPIs de disponibilidad."
+  },
+  {
+    "source_id": "guia-trazas-distribuidas",
+    "title": "Guía de observabilidad y trazas distribuidas",
+    "category": "observability",
+    "tags": ["trazas", "logs", "observabilidad", "latencia", "span"],
+    "content": "Las trazas distribuidas permiten seguir solicitudes entre servicios. Un trace_id facilita correlacionar errores, logs y tiempos de procesamiento."
+  },
+  {
+    "source_id": "guia-idempotencia",
+    "title": "Idempotencia en operaciones de pago",
+    "category": "payments",
+    "tags": ["api", "pago", "idempotencia", "reintentos"],
+    "content": "Una clave de idempotencia evita pagos duplicados cuando el cliente reintenta la misma operación."
+  }
+]

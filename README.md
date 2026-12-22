@@ -139,6 +139,7 @@ Desde la carpeta raíz:
 ```powershell
 py -3.12 -m venv .venv
 ```
+
 <img width="886" height="66" alt="image" src="https://github.com/user-attachments/assets/0de76a8f-63a9-4638-bfa5-08ff4b5f311c" />
 
 ```powershell

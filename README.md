@@ -184,8 +184,14 @@ python -c "import secrets; print(secrets.token_urlsafe(32))"
 
 ```powershell
 docker compose up -d --build
+```
+
+<img width="886" height="309" alt="image" src="https://github.com/user-attachments/assets/7b177b6b-10eb-4004-a780-14ab8b651bac" />
+
+```powershell
 docker compose ps
 ```
+<img width="886" height="108" alt="image" src="https://github.com/user-attachments/assets/ef32cd23-1a03-4f49-a1de-0420fd1ca39c" />
 
 Si modificaste el `.env` después de crear los contenedores:
 
@@ -198,6 +204,8 @@ Verificar la API:
 ```powershell
 Invoke-RestMethod http://127.0.0.1:8000/health
 ```
+
+<img width="886" height="147" alt="image" src="https://github.com/user-attachments/assets/d9eac303-06f6-4ecc-835e-b61f37b4c134" />
 
 **Resultado observado:** `status = ok`, `redis = connected`; los servicios `api`, `worker` y `redis` estaban levantados y Redis figuraba `healthy`.
 

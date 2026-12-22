@@ -138,10 +138,23 @@ Desde la carpeta raíz:
 
 ```powershell
 py -3.12 -m venv .venv
+
+<img width="886" height="66" alt="image" src="https://github.com/user-attachments/assets/0de76a8f-63a9-4638-bfa5-08ff4b5f311c" />
+```
+```powershell
 .\.venv\Scripts\Activate.ps1
+```
+<img width="886" height="81" alt="image" src="https://github.com/user-attachments/assets/79b0f4f2-d72c-4e25-a782-983e673230b6" />
+
+```powershell
 python -m pip install -r requirements.txt
+```
+<img width="886" height="471" alt="image" src="https://github.com/user-attachments/assets/19aa2f4c-9ace-4332-95d7-b5b1a8c46064" />
+
+```powershell
 Copy-Item .env.example .env
 ```
+<img width="886" height="93" alt="image" src="https://github.com/user-attachments/assets/2d1f3d24-db9e-4028-8e40-d853f6d98f44" />
 
 En `.env` configurá tus valores privados. Este es un ejemplo **sin credenciales reales**:
 
@@ -156,7 +169,7 @@ LANGSMITH_API_KEY=REEMPLAZAR_LANGSMITH
 LANGSMITH_PROJECT=CoderHouseE7
 ```
 
-**Configuración de la sesión verificada:** se utilizó el agente `CoderHouse E7` en el entorno `Local` de LangSmith. Si tu cuenta opera en la región AWS correspondiente, configurá también el endpoint de esa región (por ejemplo `LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com`) y mantené la configuración de conexión al agente que ya funcione en tu workspace. Las variables de identificación del agente y del proyecto dependen de esa configuración; **no reemplaces una configuración de trazas que ya esté funcionando solo para copiar el ejemplo**.
+**Configuración de la sesión verificada:** se utilizó el agente `CoderHouse E7` en el entorno `Local` de LangSmith. Si nuestra cuenta opera en la región AWS correspondiente, configurar también el endpoint de esa región (por ejemplo `LANGSMITH_ENDPOINT=https://aws.api.smith.langchain.com`) y mantener la configuración de conexión al agente que ya funcione en nuestro workspace. Las variables de identificación del agente y del proyecto dependen de esa configuración; **no reemplazar una configuración de trazas que ya esté funcionando solo para copiar el ejemplo**.
 
 Para generar una clave de aprobación privada:
 

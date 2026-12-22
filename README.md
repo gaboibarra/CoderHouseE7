@@ -336,7 +336,7 @@ Los siguientes importes se leyeron de los detalles de las cinco ejecuciones. Los
 
 **Costo promedio estimado:** USD **0,00168** por ejecución. Es el costo registrado por LangSmith para las llamadas del modelo, **no** el costo integral de infraestructura, Docker o Redis.
 
-La captura siguiente muestra el desglose de **una** traza (ejecución 1), con su duración, tokens y costo. Los importes de las otras cuatro trazas fueron transcritos desde la misma interfaz, pero **no contamos con capturas individuales de ellas en este paquete**.
+La captura siguiente muestra el desglose de **una** traza (ejecución 1), con su duración, tokens y costo. Los importes de las otras cuatro trazas fueron transcritos desde la misma interfaz.
 
 ![Detalle de una traza: tokens y costo en LangSmith](screenshots/02_langsmith_costo_una_traza.webp)
 

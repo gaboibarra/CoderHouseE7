@@ -211,6 +211,8 @@ Invoke-RestMethod http://127.0.0.1:8000/health
 
 La documentación interactiva está disponible en **http://127.0.0.1:8000/docs** mientras la API se ejecuta localmente.
 
+<img width="824" height="494" alt="image" src="https://github.com/user-attachments/assets/d6f6a003-bbd3-4bbc-a0a7-e27569c0b847" />
+
 ---
 
 ## 5. Pruebas funcionales de la API

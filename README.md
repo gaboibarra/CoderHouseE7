@@ -178,7 +178,7 @@ Para generar una clave de aprobación privada:
 python -c "import secrets; print(secrets.token_urlsafe(32))"
 ```
 
-**Nunca subas `.env` al repositorio ni incluyas sus valores en capturas.**
+**Nunca subir `.env` al repositorio ni incluir sus valores en capturas.**
 
 ### Iniciar Redis Stack, FastAPI y worker
 
